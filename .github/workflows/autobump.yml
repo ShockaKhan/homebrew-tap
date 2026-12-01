@@ -34,7 +34,15 @@ jobs:
           TAP: ${{ steps.homebrew.outputs.tap-name }}
         run: |
           # Formulae (Emacs, which needs bottles) are bumped by hand, so only casks here.
-          brew livecheck --tap "$TAP" --cask --newer-only --json > outdated.json
+          # livecheck exits non-zero if any single upstream hiccups; retry, then
+          # carry on with whatever valid JSON it produced rather than failing the run.
+          for attempt in 1 2 3; do
+            if brew livecheck --tap "$TAP" --cask --newer-only --json > outdated.json; then
+              break
+            fi
+            echo "::warning::livecheck attempt $attempt exited non-zero"
+            sleep 20
+          done
           python3 -I - <<'PY'
           import json, os
           skip = {"emacs-pgtk-linux"}  # versioned together with the emacs formula
