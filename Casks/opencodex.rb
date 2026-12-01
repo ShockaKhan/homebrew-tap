@@ -1,6 +1,6 @@
 cask "opencodex" do
-  version "2.100.11"
-  sha256 x86_64_linux: "48bc5ecaaf9d8d13aba60e6b36dd0b7fb006e7824707b225f73caa4b9d73a85c"
+  version "2.100.12"
+  sha256 x86_64_linux: "27b8d0e7c2e89da5f2b800d067377f6a359faa7dd8c21ca1eb07bc1b322a069f"
 
   url "https://github.com/lidge-jun/opencodex/releases/download/v#{version}/OpenCodex-#{version}-linux-x86_64.AppImage"
   name "OpenCodex"
