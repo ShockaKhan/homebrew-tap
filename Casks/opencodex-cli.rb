@@ -1,9 +1,9 @@
 cask "opencodex-cli" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.100.12"
-  sha256 arm64_linux:  "a8cc9928893b6bc2e9578e1a077c81adc750bd43c7458e561d70ce35feb0e1eb",
-         x86_64_linux: "818aed2b18198b789238fcc97fe34c0d295f816d8082fcfff9766526dbec849b"
+  version "2.100.13"
+  sha256 arm64_linux:  "c57254aa85f4e27edf659c1983d0642eee34e9cfb905be5ba0b14426a69173b7",
+         x86_64_linux: "30ba564fec9d69689bcd9358849c83a4501e3b7929002055eed3dea4cf21d74f"
 
   url "https://github.com/lidge-jun/opencodex/releases/download/v#{version}/ocx-#{version}-bun-linux-#{arch}.tar.gz"
   name "OpenCodex CLI"
