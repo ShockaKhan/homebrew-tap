@@ -1,6 +1,6 @@
 cask "omp-desktop" do
-  version "0.16.0"
-  sha256 x86_64_linux: "46a8d79a550241979502bfb633126f03e356b4890d870b6ef4cae192ac7a97e3"
+  version "0.16.1"
+  sha256 x86_64_linux: "c849a37bf91e6b22046c3d3d1797c70fd6aae4cc9cf0a617ba73049e3365eae2"
 
   url "https://github.com/apoc/omp-desktop/releases/download/v#{version}/OMP.Desktop_#{version}_amd64.AppImage"
   name "OMP Desktop"
