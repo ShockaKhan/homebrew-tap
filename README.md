@@ -16,9 +16,6 @@ brew install --cask shockakhan/tap/<name>
 | `claude-desktop-linux` | Claude (beta) | `claude-desktop` | x86_64, arm64 |
 | `thorium-reader-linux` | Thorium Reader | `thorium-reader` | x86_64, arm64 |
 | `paseo-linux` | Paseo | `paseo-desktop`, `paseo` | x86_64 |
-| `omp-desktop` | OMP Desktop (needs `brew install can1357/tap/omp`) | `omp-desktop /path` | x86_64 |
-| `opencodex` | OpenCodex desktop | `opencodex-desktop` | x86_64 |
-| `opencodex-cli` | OpenCodex CLI and proxy | `ocx`, `opencodex` | x86_64, arm64 |
 | `emacs-pgtk-linux` | Desktop entries for the Emacs formula | | x86_64, arm64 |
 
 | Formula | App | Arch |

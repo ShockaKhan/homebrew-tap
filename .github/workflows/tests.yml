@@ -18,7 +18,7 @@ defaults:
 
 env:
   # Smoke-launched under Xvfb. Everything else gets install/uninstall checks only.
-  SMOKE_CASKS: "thorium-reader-linux paseo-linux omp-desktop opencodex"
+  SMOKE_CASKS: "thorium-reader-linux paseo-linux"
   # Covered by the Emacs workflows (they need the formula's bottle).
   SKIP_INSTALL: "emacs-pgtk-linux"
 
