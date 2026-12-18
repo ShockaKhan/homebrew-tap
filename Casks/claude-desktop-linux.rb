@@ -1,9 +1,9 @@
 cask "claude-desktop-linux" do
   arch arm: "arm64", intel: "amd64"
 
-  version "19.28495.1"
-  sha256 arm64_linux:  "a86f623df99609d518b9bb9faa5b306c3af6e7f6aaf6708650a7d3ce5b52224b",
-         x86_64_linux: "ee0369ee509df6869a6181ea3cf25d0815a8fb802899ab5951b262e468f5b011"
+  version "19.39161.1"
+  sha256 arm64_linux:  "44502ea206a4413e3e0c6d0ebeb39ef965d5c13b424e39b287615bded08ef956",
+         x86_64_linux: "fc80a4bbbdc1ad98290f1969619321b54faf19d309dbd1ec4996f17d528f464c"
 
   url "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_#{version}_#{arch}.deb"
   name "Claude"
